@@ -229,7 +229,7 @@ export function ScribeGame({ scroll }: { scroll: DailyScroll }) {
     const marks = results
       .map((result) => (result.answer ? TIERS[result.answer.tier].symbol : "○"))
       .join(" ");
-    const text = `SCRIBE · ${scroll.title}\n${marks}\n${total.toLocaleString()} points · ${results.filter((r) => r.answer).length}/7 answered\nRole: ${role.name}`;
+    const text = `SCRIBE · ${scroll.title}\n${marks}\n${total.toLocaleString()} points · ${results.filter((r) => r.answer).length}/7 answered\nRole: ${role.name}\n\nPlay Scribe: https://kaedinvizitiu.github.io/scribe/`;
     if (navigator.share) {
       await navigator.share({ title: "My Scribe result", text });
     } else {
